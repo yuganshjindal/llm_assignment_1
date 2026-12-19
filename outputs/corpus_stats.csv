@@ -1,0 +1,8 @@
+step,documents,pages,words,pages_removed,words_removed
+0. Raw extraction,6,464,167698,0,0
+1a. Page length filter (>=30 words),6,463,167674,1,24
+1b. Document length filter (>=500 words),6,463,167674,0,0
+2a. Exact page dedup (SHA-256),6,463,167674,0,0
+"2b. Near-dup dedup (MinHash, Jaccard>=0.8)",6,463,167674,0,0
+2c. Repeated header/footer removal,6,463,160697,0,6977
+"3. Language filter (langdetect, en, p>=0.90)",6,463,160697,0,0
